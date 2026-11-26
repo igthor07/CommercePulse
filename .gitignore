@@ -1,0 +1,28 @@
+# Datasets
+datasets/
+*.parquet
+*.tar.gz
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Logs and checkpoints
+logs/
+checkpoints/
+spark-warehouse/
+metastore_db/
+
+# Research reports
+research/
+
+# Jupyter
+.ipynb_checkpoints/
