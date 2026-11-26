@@ -1,0 +1,525 @@
+{
+    "total_events": 50000000,
+    "expected_events": 50000000,
+    "schema": [
+        [
+            "event_id",
+            "string"
+        ],
+        [
+            "session_id",
+            "string"
+        ],
+        [
+            "user_id",
+            "string"
+        ],
+        [
+            "event_type",
+            "string"
+        ],
+        [
+            "page_url",
+            "string"
+        ],
+        [
+            "device_type",
+            "string"
+        ],
+        [
+            "event_timestamp",
+            "string"
+        ],
+        [
+            "session_duration_sec",
+            "int"
+        ]
+    ],
+    "missing_values": {
+        "event_id": 0,
+        "session_id": 0,
+        "user_id": 0,
+        "event_type": 0,
+        "page_url": 0,
+        "device_type": 0,
+        "event_timestamp": 0,
+        "session_duration_sec": 0
+    },
+    "duplicate_event_ids": 0,
+    "invalid_timestamps": 0,
+    "date_coverage": {
+        "earliest": "2024-01-01 00:00:04",
+        "latest": "2026-07-31 23:59:45"
+    },
+    "unique_entities": {
+        "unique_users": 2000000,
+        "unique_sessions": 4999776
+    },
+    "event_types": [
+        {
+            "event_type": "page_view",
+            "count": 16998150
+        },
+        {
+            "event_type": "click",
+            "count": 12001905
+        },
+        {
+            "event_type": "scroll",
+            "count": 7002441
+        },
+        {
+            "event_type": "search",
+            "count": 3997840
+        },
+        {
+            "event_type": "add_to_cart",
+            "count": 2998943
+        },
+        {
+            "event_type": "login",
+            "count": 2251456
+        },
+        {
+            "event_type": "checkout_start",
+            "count": 1500949
+        },
+        {
+            "event_type": "logout",
+            "count": 1499669
+        },
+        {
+            "event_type": "remove_from_cart",
+            "count": 1000209
+        },
+        {
+            "event_type": "purchase",
+            "count": 748438
+        }
+    ],
+    "device_distribution": [
+        {
+            "device_type": "mobile",
+            "count": 29000158
+        },
+        {
+            "device_type": "tablet",
+            "count": 4002923
+        },
+        {
+            "device_type": "desktop",
+            "count": 16996919
+        }
+    ],
+    "monthly_distribution": [
+        {
+            "year": 2024,
+            "month": 1,
+            "count": 1645556
+        },
+        {
+            "year": 2024,
+            "month": 2,
+            "count": 1538364
+        },
+        {
+            "year": 2024,
+            "month": 3,
+            "count": 1642425
+        },
+        {
+            "year": 2024,
+            "month": 4,
+            "count": 1591478
+        },
+        {
+            "year": 2024,
+            "month": 5,
+            "count": 1642386
+        },
+        {
+            "year": 2024,
+            "month": 6,
+            "count": 1587933
+        },
+        {
+            "year": 2024,
+            "month": 7,
+            "count": 1644025
+        },
+        {
+            "year": 2024,
+            "month": 8,
+            "count": 1644965
+        },
+        {
+            "year": 2024,
+            "month": 9,
+            "count": 1590204
+        },
+        {
+            "year": 2024,
+            "month": 10,
+            "count": 1641126
+        },
+        {
+            "year": 2024,
+            "month": 11,
+            "count": 1591117
+        },
+        {
+            "year": 2024,
+            "month": 12,
+            "count": 1642152
+        },
+        {
+            "year": 2025,
+            "month": 1,
+            "count": 1644423
+        },
+        {
+            "year": 2025,
+            "month": 2,
+            "count": 1483854
+        },
+        {
+            "year": 2025,
+            "month": 3,
+            "count": 1643839
+        },
+        {
+            "year": 2025,
+            "month": 4,
+            "count": 1592185
+        },
+        {
+            "year": 2025,
+            "month": 5,
+            "count": 1645505
+        },
+        {
+            "year": 2025,
+            "month": 6,
+            "count": 1589874
+        },
+        {
+            "year": 2025,
+            "month": 7,
+            "count": 1642181
+        },
+        {
+            "year": 2025,
+            "month": 8,
+            "count": 1643841
+        },
+        {
+            "year": 2025,
+            "month": 9,
+            "count": 1592479
+        },
+        {
+            "year": 2025,
+            "month": 10,
+            "count": 1643676
+        },
+        {
+            "year": 2025,
+            "month": 11,
+            "count": 1590238
+        },
+        {
+            "year": 2025,
+            "month": 12,
+            "count": 1644875
+        },
+        {
+            "year": 2026,
+            "month": 1,
+            "count": 1643094
+        },
+        {
+            "year": 2026,
+            "month": 2,
+            "count": 1484823
+        },
+        {
+            "year": 2026,
+            "month": 3,
+            "count": 1644459
+        },
+        {
+            "year": 2026,
+            "month": 4,
+            "count": 1590244
+        },
+        {
+            "year": 2026,
+            "month": 5,
+            "count": 1642823
+        },
+        {
+            "year": 2026,
+            "month": 6,
+            "count": 1590190
+        },
+        {
+            "year": 2026,
+            "month": 7,
+            "count": 1645666
+        }
+    ],
+    "duration_statistics": [
+        {
+            "summary": "count",
+            "session_duration_sec": "50000000"
+        },
+        {
+            "summary": "mean",
+            "session_duration_sec": "152.459708"
+        },
+        {
+            "summary": "stddev",
+            "session_duration_sec": "15067.910679728446"
+        },
+        {
+            "summary": "min",
+            "session_duration_sec": "5"
+        },
+        {
+            "summary": "max",
+            "session_duration_sec": "91125309"
+        }
+    ],
+    "duration_percentiles": [
+        16.0,
+        36.0,
+        91.0,
+        408.0,
+        1492.0,
+        91125309.0
+    ],
+    "duration_anomalies": {
+        "negative": 0,
+        "above_1_hour": 165032,
+        "above_24_hours": 2641
+    },
+    "multi_user_sessions": 4997535,
+    "top_pages": [
+        {
+            "page_url": "/category/home",
+            "count": 1064313
+        },
+        {
+            "page_url": "/deals",
+            "count": 1064076
+        },
+        {
+            "page_url": "/",
+            "count": 1063478
+        },
+        {
+            "page_url": "/category/apparel",
+            "count": 1063295
+        },
+        {
+            "page_url": "/products",
+            "count": 1063145
+        },
+        {
+            "page_url": "/blog/post",
+            "count": 1062848
+        },
+        {
+            "page_url": "/category/electronics",
+            "count": 1062744
+        },
+        {
+            "page_url": "/account/orders",
+            "count": 1062699
+        },
+        {
+            "page_url": "/help",
+            "count": 1062064
+        },
+        {
+            "page_url": "/cart",
+            "count": 1061803
+        },
+        {
+            "page_url": "/search",
+            "count": 1061774
+        },
+        {
+            "page_url": "/blog",
+            "count": 1061632
+        },
+        {
+            "page_url": "/account",
+            "count": 1061470
+        },
+        {
+            "page_url": "/products/detail",
+            "count": 1061116
+        },
+        {
+            "page_url": "/login",
+            "count": 1061052
+        },
+        {
+            "page_url": "/checkout",
+            "count": 1060641
+        }
+    ],
+    "events_by_device": [
+        {
+            "event_type": "checkout_start",
+            "device_type": "tablet",
+            "count": 120406
+        },
+        {
+            "event_type": "login",
+            "device_type": "mobile",
+            "count": 1306835
+        },
+        {
+            "event_type": "remove_from_cart",
+            "device_type": "tablet",
+            "count": 79686
+        },
+        {
+            "event_type": "page_view",
+            "device_type": "tablet",
+            "count": 1361937
+        },
+        {
+            "event_type": "click",
+            "device_type": "desktop",
+            "count": 4080204
+        },
+        {
+            "event_type": "logout",
+            "device_type": "mobile",
+            "count": 869361
+        },
+        {
+            "event_type": "checkout_start",
+            "device_type": "mobile",
+            "count": 870760
+        },
+        {
+            "event_type": "logout",
+            "device_type": "desktop",
+            "count": 510135
+        },
+        {
+            "event_type": "checkout_start",
+            "device_type": "desktop",
+            "count": 509783
+        },
+        {
+            "event_type": "add_to_cart",
+            "device_type": "desktop",
+            "count": 1018228
+        },
+        {
+            "event_type": "purchase",
+            "device_type": "mobile",
+            "count": 434690
+        },
+        {
+            "event_type": "add_to_cart",
+            "device_type": "mobile",
+            "count": 1739995
+        },
+        {
+            "event_type": "login",
+            "device_type": "tablet",
+            "count": 179740
+        },
+        {
+            "event_type": "search",
+            "device_type": "tablet",
+            "count": 319558
+        },
+        {
+            "event_type": "add_to_cart",
+            "device_type": "tablet",
+            "count": 240720
+        },
+        {
+            "event_type": "click",
+            "device_type": "tablet",
+            "count": 960095
+        },
+        {
+            "event_type": "scroll",
+            "device_type": "mobile",
+            "count": 4059603
+        },
+        {
+            "event_type": "purchase",
+            "device_type": "desktop",
+            "count": 253861
+        },
+        {
+            "event_type": "search",
+            "device_type": "desktop",
+            "count": 1359217
+        },
+        {
+            "event_type": "remove_from_cart",
+            "device_type": "mobile",
+            "count": 579437
+        },
+        {
+            "event_type": "page_view",
+            "device_type": "mobile",
+            "count": 9858806
+        },
+        {
+            "event_type": "login",
+            "device_type": "desktop",
+            "count": 764881
+        },
+        {
+            "event_type": "remove_from_cart",
+            "device_type": "desktop",
+            "count": 341086
+        },
+        {
+            "event_type": "click",
+            "device_type": "mobile",
+            "count": 6961606
+        },
+        {
+            "event_type": "scroll",
+            "device_type": "tablet",
+            "count": 560721
+        },
+        {
+            "event_type": "scroll",
+            "device_type": "desktop",
+            "count": 2382117
+        },
+        {
+            "event_type": "purchase",
+            "device_type": "tablet",
+            "count": 59887
+        },
+        {
+            "event_type": "page_view",
+            "device_type": "desktop",
+            "count": 5777407
+        },
+        {
+            "event_type": "search",
+            "device_type": "mobile",
+            "count": 2319065
+        },
+        {
+            "event_type": "logout",
+            "device_type": "tablet",
+            "count": 120173
+        }
+    ]
+}

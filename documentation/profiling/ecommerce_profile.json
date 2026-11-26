@@ -1,0 +1,857 @@
+{
+    "record_counts": {
+        "customers": 1000000,
+        "orders": 1075683,
+        "products": 50000,
+        "order_items": 4280732,
+        "sessions": 7455296,
+        "returns": 400293,
+        "support_tickets": 66938
+    },
+    "schemas": {
+        "customers": [
+            [
+                "customer_id",
+                "string"
+            ],
+            [
+                "signup_date",
+                "string"
+            ],
+            [
+                "region",
+                "string"
+            ],
+            [
+                "segment",
+                "string"
+            ],
+            [
+                "lifetime_orders",
+                "int"
+            ],
+            [
+                "lifetime_spend",
+                "float"
+            ],
+            [
+                "email_domain",
+                "string"
+            ]
+        ],
+        "orders": [
+            [
+                "order_id",
+                "string"
+            ],
+            [
+                "customer_id",
+                "string"
+            ],
+            [
+                "session_id",
+                "string"
+            ],
+            [
+                "order_date",
+                "string"
+            ],
+            [
+                "status",
+                "string"
+            ],
+            [
+                "item_count",
+                "int"
+            ],
+            [
+                "order_total",
+                "float"
+            ],
+            [
+                "payment_method",
+                "string"
+            ]
+        ],
+        "products": [
+            [
+                "product_id",
+                "string"
+            ],
+            [
+                "category",
+                "string"
+            ],
+            [
+                "subcategory",
+                "string"
+            ],
+            [
+                "price",
+                "float"
+            ],
+            [
+                "cost",
+                "float"
+            ],
+            [
+                "brand",
+                "string"
+            ],
+            [
+                "launch_date",
+                "string"
+            ],
+            [
+                "avg_rating",
+                "float"
+            ]
+        ],
+        "order_items": [
+            [
+                "order_item_id",
+                "string"
+            ],
+            [
+                "order_id",
+                "string"
+            ],
+            [
+                "product_id",
+                "string"
+            ],
+            [
+                "quantity",
+                "int"
+            ],
+            [
+                "unit_price",
+                "float"
+            ],
+            [
+                "line_total",
+                "float"
+            ]
+        ],
+        "sessions": [
+            [
+                "session_id",
+                "string"
+            ],
+            [
+                "customer_id",
+                "string"
+            ],
+            [
+                "session_start",
+                "string"
+            ],
+            [
+                "device",
+                "string"
+            ],
+            [
+                "channel",
+                "string"
+            ],
+            [
+                "pages_viewed",
+                "int"
+            ],
+            [
+                "converted",
+                "boolean"
+            ]
+        ],
+        "returns": [
+            [
+                "return_id",
+                "string"
+            ],
+            [
+                "order_id",
+                "string"
+            ],
+            [
+                "order_item_id",
+                "string"
+            ],
+            [
+                "product_id",
+                "string"
+            ],
+            [
+                "return_date",
+                "string"
+            ],
+            [
+                "reason",
+                "string"
+            ],
+            [
+                "refund_amount",
+                "float"
+            ]
+        ],
+        "support_tickets": [
+            [
+                "ticket_id",
+                "string"
+            ],
+            [
+                "customer_id",
+                "string"
+            ],
+            [
+                "order_id",
+                "string"
+            ],
+            [
+                "created_date",
+                "string"
+            ],
+            [
+                "category",
+                "string"
+            ],
+            [
+                "priority",
+                "string"
+            ],
+            [
+                "status",
+                "string"
+            ],
+            [
+                "resolution_days",
+                "int"
+            ]
+        ]
+    },
+    "filtered_orders": 956777,
+    "delivered_orders": 901762,
+    "missing_values": {
+        "order_id": 0,
+        "customer_id": 0,
+        "session_id": 0,
+        "order_date": 0,
+        "status": 0,
+        "item_count": 0,
+        "order_total": 0,
+        "payment_method": 0
+    },
+    "duplicate_order_ids": 0,
+    "foreign_key_checks": {
+        "orders_customers": 0,
+        "orders_sessions": 0,
+        "items_orders": 0,
+        "items_products": 0,
+        "returns_items": 0,
+        "tickets_orders": 0
+    },
+    "invalid_order_values": 0,
+    "amount_mismatches": 0,
+    "item_count_mismatches": 0,
+    "orders_without_items": 0,
+    "return_date_violations": 0,
+    "signup_date_violations": 0,
+    "session_date_violations": 0,
+    "ticket_date_violations": 0,
+    "order_status": [
+        {
+            "status": "shipped",
+            "count": 8943
+        },
+        {
+            "status": "cancelled",
+            "count": 37854
+        },
+        {
+            "status": "delivered",
+            "count": 901762
+        },
+        {
+            "status": "returned",
+            "count": 8218
+        }
+    ],
+    "payment_methods": [
+        {
+            "payment_method": "card",
+            "count": 191223
+        },
+        {
+            "payment_method": "googlepay",
+            "count": 191081
+        },
+        {
+            "payment_method": "giftcard",
+            "count": 191143
+        },
+        {
+            "payment_method": "applepay",
+            "count": 191373
+        },
+        {
+            "payment_method": "paypal",
+            "count": 191957
+        }
+    ],
+    "monthly_sales": [
+        {
+            "year": 2024,
+            "month": 1,
+            "orders": 11052,
+            "sales": 5030727.54,
+            "aov": 455.19
+        },
+        {
+            "year": 2024,
+            "month": 2,
+            "orders": 10743,
+            "sales": 4958719.23,
+            "aov": 461.58
+        },
+        {
+            "year": 2024,
+            "month": 3,
+            "orders": 12185,
+            "sales": 5565701.57,
+            "aov": 456.77
+        },
+        {
+            "year": 2024,
+            "month": 4,
+            "orders": 12457,
+            "sales": 5746822.94,
+            "aov": 461.33
+        },
+        {
+            "year": 2024,
+            "month": 5,
+            "orders": 13412,
+            "sales": 6078489.51,
+            "aov": 453.21
+        },
+        {
+            "year": 2024,
+            "month": 6,
+            "orders": 13723,
+            "sales": 6232454.78,
+            "aov": 454.16
+        },
+        {
+            "year": 2024,
+            "month": 7,
+            "orders": 15045,
+            "sales": 6819367.82,
+            "aov": 453.26
+        },
+        {
+            "year": 2024,
+            "month": 8,
+            "orders": 15588,
+            "sales": 7194318.58,
+            "aov": 461.53
+        },
+        {
+            "year": 2024,
+            "month": 9,
+            "orders": 16274,
+            "sales": 7476874.74,
+            "aov": 459.44
+        },
+        {
+            "year": 2024,
+            "month": 10,
+            "orders": 17299,
+            "sales": 7922785.51,
+            "aov": 457.99
+        },
+        {
+            "year": 2024,
+            "month": 11,
+            "orders": 17425,
+            "sales": 7914545.7,
+            "aov": 454.21
+        },
+        {
+            "year": 2024,
+            "month": 12,
+            "orders": 18853,
+            "sales": 8610351.26,
+            "aov": 456.71
+        },
+        {
+            "year": 2025,
+            "month": 1,
+            "orders": 20149,
+            "sales": 9227675.2,
+            "aov": 457.97
+        },
+        {
+            "year": 2025,
+            "month": 2,
+            "orders": 19084,
+            "sales": 8787986.89,
+            "aov": 460.49
+        },
+        {
+            "year": 2025,
+            "month": 3,
+            "orders": 22137,
+            "sales": 10192131.7,
+            "aov": 460.41
+        },
+        {
+            "year": 2025,
+            "month": 4,
+            "orders": 22696,
+            "sales": 10399600.33,
+            "aov": 458.21
+        },
+        {
+            "year": 2025,
+            "month": 5,
+            "orders": 24360,
+            "sales": 11129401.11,
+            "aov": 456.87
+        },
+        {
+            "year": 2025,
+            "month": 6,
+            "orders": 24953,
+            "sales": 11433978.96,
+            "aov": 458.22
+        },
+        {
+            "year": 2025,
+            "month": 7,
+            "orders": 27215,
+            "sales": 12389274.6,
+            "aov": 455.24
+        },
+        {
+            "year": 2025,
+            "month": 8,
+            "orders": 28573,
+            "sales": 13034163.78,
+            "aov": 456.17
+        },
+        {
+            "year": 2025,
+            "month": 9,
+            "orders": 29444,
+            "sales": 13281757.64,
+            "aov": 451.09
+        },
+        {
+            "year": 2025,
+            "month": 10,
+            "orders": 32586,
+            "sales": 14871798.16,
+            "aov": 456.39
+        },
+        {
+            "year": 2025,
+            "month": 11,
+            "orders": 32869,
+            "sales": 15020319.47,
+            "aov": 456.98
+        },
+        {
+            "year": 2025,
+            "month": 12,
+            "orders": 36089,
+            "sales": 16555005.0,
+            "aov": 458.73
+        },
+        {
+            "year": 2026,
+            "month": 1,
+            "orders": 38942,
+            "sales": 17747479.44,
+            "aov": 455.74
+        },
+        {
+            "year": 2026,
+            "month": 2,
+            "orders": 37347,
+            "sales": 17176104.43,
+            "aov": 459.91
+        },
+        {
+            "year": 2026,
+            "month": 3,
+            "orders": 45142,
+            "sales": 20674071.92,
+            "aov": 457.98
+        },
+        {
+            "year": 2026,
+            "month": 4,
+            "orders": 47616,
+            "sales": 21803104.92,
+            "aov": 457.89
+        },
+        {
+            "year": 2026,
+            "month": 5,
+            "orders": 53944,
+            "sales": 24579088.79,
+            "aov": 455.64
+        },
+        {
+            "year": 2026,
+            "month": 6,
+            "orders": 59562,
+            "sales": 27258432.67,
+            "aov": 457.65
+        },
+        {
+            "year": 2026,
+            "month": 7,
+            "orders": 74297,
+            "sales": 33955572.07,
+            "aov": 457.02
+        },
+        {
+            "year": 2026,
+            "month": 8,
+            "orders": 50701,
+            "sales": 23159555.22,
+            "aov": 456.79
+        }
+    ],
+    "sales_kpis": {
+        "gross_delivered_sales": 412227661.47,
+        "delivered_order_refunds": 35640502.85,
+        "net_delivered_sales": 376587158.62
+    },
+    "category_sales": [
+        {
+            "category": "Home",
+            "quantity": 1632789,
+            "sales": 71507871.98
+        },
+        {
+            "category": "Beauty",
+            "quantity": 1269353,
+            "sales": 31716919.07
+        },
+        {
+            "category": "Apparel",
+            "quantity": 2521015,
+            "sales": 78763677.67
+        },
+        {
+            "category": "Toys",
+            "quantity": 718934,
+            "sales": 15758371.74
+        },
+        {
+            "category": "Electronics",
+            "quantity": 1801619,
+            "sales": 169721092.0
+        },
+        {
+            "category": "Sports",
+            "quantity": 1085734,
+            "sales": 44759729.04
+        }
+    ],
+    "customer_segments": [
+        {
+            "segment": "vip",
+            "orders": 451705,
+            "customers": 69457,
+            "aov": 547.52,
+            "purchase_frequency": 6.5
+        },
+        {
+            "segment": "new",
+            "orders": 42744,
+            "customers": 40685,
+            "aov": 261.69,
+            "purchase_frequency": 1.05
+        },
+        {
+            "segment": "casual",
+            "orders": 149892,
+            "customers": 121776,
+            "aov": 318.88,
+            "purchase_frequency": 1.23
+        },
+        {
+            "segment": "loyal",
+            "orders": 312436,
+            "customers": 147058,
+            "aov": 411.0,
+            "purchase_frequency": 2.12
+        }
+    ],
+    "regional_orders": [
+        {
+            "region": "Midwest",
+            "count": 159949
+        },
+        {
+            "region": "Southwest",
+            "count": 158924
+        },
+        {
+            "region": "Northwest",
+            "count": 160263
+        },
+        {
+            "region": "West",
+            "count": 159512
+        },
+        {
+            "region": "Northeast",
+            "count": 158452
+        },
+        {
+            "region": "Southeast",
+            "count": 159677
+        }
+    ],
+    "conversion_by_device": [
+        {
+            "device": "mobile",
+            "sessions": 4111964,
+            "converted_sessions": 592630,
+            "conversion_rate": 14.41
+        },
+        {
+            "device": "tablet",
+            "sessions": 530398,
+            "converted_sessions": 76442,
+            "conversion_rate": 14.41
+        },
+        {
+            "device": "desktop",
+            "sessions": 1990193,
+            "converted_sessions": 287705,
+            "conversion_rate": 14.46
+        }
+    ],
+    "conversion_by_channel": [
+        {
+            "channel": "direct",
+            "sessions": 994473,
+            "converted_sessions": 143336,
+            "conversion_rate": 14.41
+        },
+        {
+            "channel": "email",
+            "sessions": 1193103,
+            "converted_sessions": 171899,
+            "conversion_rate": 14.41
+        },
+        {
+            "channel": "organic",
+            "sessions": 1990596,
+            "converted_sessions": 287349,
+            "conversion_rate": 14.44
+        },
+        {
+            "channel": "paid",
+            "sessions": 1459274,
+            "converted_sessions": 210692,
+            "conversion_rate": 14.44
+        },
+        {
+            "channel": "social",
+            "sessions": 995109,
+            "converted_sessions": 143501,
+            "conversion_rate": 14.42
+        }
+    ],
+    "return_reasons": [
+        {
+            "reason": "not as described",
+            "count": 58901
+        },
+        {
+            "reason": "arrived late",
+            "count": 59354
+        },
+        {
+            "reason": "changed mind",
+            "count": 59425
+        },
+        {
+            "reason": "wrong size",
+            "count": 59654
+        },
+        {
+            "reason": "defective",
+            "count": 58997
+        },
+        {
+            "reason": "better price elsewhere",
+            "count": 59843
+        }
+    ],
+    "category_refunds": [
+        {
+            "category": "Home",
+            "returns": 34381,
+            "refund": 3804827.43
+        },
+        {
+            "category": "Beauty",
+            "returns": 21436,
+            "refund": 1323142.28
+        },
+        {
+            "category": "Apparel",
+            "returns": 192790,
+            "refund": 15030335.72
+        },
+        {
+            "category": "Toys",
+            "returns": 15020,
+            "refund": 829745.58
+        },
+        {
+            "category": "Electronics",
+            "returns": 60491,
+            "refund": 14248126.01
+        },
+        {
+            "category": "Sports",
+            "returns": 32056,
+            "refund": 3301263.56
+        }
+    ],
+    "support_categories": [
+        {
+            "category": "returns",
+            "count": 10590
+        },
+        {
+            "category": "billing",
+            "count": 21548
+        },
+        {
+            "category": "account",
+            "count": 7549
+        },
+        {
+            "category": "complaint",
+            "count": 7489
+        },
+        {
+            "category": "product question",
+            "count": 7515
+        },
+        {
+            "category": "shipping",
+            "count": 7590
+        }
+    ],
+    "support_status": [
+        {
+            "status": "closed",
+            "count": 18689
+        },
+        {
+            "status": "open",
+            "count": 6120
+        },
+        {
+            "status": "in_progress",
+            "count": 9244
+        },
+        {
+            "status": "resolved",
+            "count": 28228
+        }
+    ],
+    "support_resolution": [
+        {
+            "category": "returns",
+            "completed": 7953,
+            "avg_days": 7.0
+        },
+        {
+            "category": "billing",
+            "completed": 16240,
+            "avg_days": 6.95
+        },
+        {
+            "category": "account",
+            "completed": 5660,
+            "avg_days": 6.96
+        },
+        {
+            "category": "complaint",
+            "completed": 5660,
+            "avg_days": 6.97
+        },
+        {
+            "category": "product question",
+            "completed": 5658,
+            "avg_days": 6.94
+        },
+        {
+            "category": "shipping",
+            "completed": 5746,
+            "avg_days": 6.97
+        }
+    ],
+    "festival_sales": [
+        {
+            "festival": "Diwali",
+            "festival_year": 2025,
+            "orders": 15935,
+            "sales": 7285384.57,
+            "aov": 457.19
+        },
+        {
+            "festival": "Christmas",
+            "festival_year": 2025,
+            "orders": 17923,
+            "sales": 8249458.9,
+            "aov": 460.27
+        },
+        {
+            "festival": "Holi",
+            "festival_year": 2026,
+            "orders": 20991,
+            "sales": 9610719.22,
+            "aov": 457.85
+        },
+        {
+            "festival": "Holi",
+            "festival_year": 2025,
+            "orders": 10706,
+            "sales": 4956887.9,
+            "aov": 463.0
+        },
+        {
+            "festival": "Diwali",
+            "festival_year": 2024,
+            "orders": 8664,
+            "sales": 3972322.12,
+            "aov": 458.49
+        },
+        {
+            "festival": "Christmas",
+            "festival_year": 2024,
+            "orders": 9193,
+            "sales": 4204736.93,
+            "aov": 457.38
+        },
+        {
+            "festival": "Holi",
+            "festival_year": 2024,
+            "orders": 5941,
+            "sales": 2689912.38,
+            "aov": 452.77
+        }
+    ],
+    "festive_sales_contribution_pct": 9.94
+}
