@@ -1,0 +1,19 @@
+name: commercepulse-hive
+services:
+  hive:
+    image: apache/hive:4.0.0
+    container_name: commercepulse-hive
+    hostname: hive
+    ports:
+      - '127.0.0.1:10000:10000'
+    environment:
+      SERVICE_NAME: hiveserver2
+      DB_DRIVER: derby
+      HIVE_CUSTOM_CONF_DIR: /cp-hive-conf
+      SERVICE_OPTS: '-Xmx2G'
+    volumes:
+      - hive-state:/opt/hive/data
+      - ../config/hive:/cp-hive-conf:ro
+      - ../datasets/hive_exports:/exports
+volumes:
+  hive-state:
