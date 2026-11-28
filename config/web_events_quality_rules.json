@@ -1,0 +1,40 @@
+{
+    "required_fields": [
+        "event_id",
+        "session_id",
+        "user_id",
+        "event_type",
+        "event_timestamp"
+    ],
+    "trim_columns": [
+        "event_id",
+        "session_id",
+        "user_id",
+        "event_type",
+        "device_type",
+        "page_url"
+    ],
+    "lowercase_columns": [
+        "event_type",
+        "device_type"
+    ],
+    "optional_fields": [
+        "device_type",
+        "page_url",
+        "session_duration_sec"
+    ],
+    "minimum_duration_seconds": 0,
+    "duration_warning_seconds": 3600,
+    "duration_severe_warning_seconds": 86400,
+    "deduplication_key": [
+        "event_id"
+    ],
+    "session_identity_columns": [
+        "user_id",
+        "session_id"
+    ],
+    "spark_session_timezone": "UTC",
+    "bronze_path": "datasets/bronze/web_events",
+    "silver_path": "datasets/silver/web_events",
+    "quarantine_path": "datasets/quarantine/web_events"
+}
