@@ -1,0 +1,17 @@
+{
+  "analysis_start": "2024-01-01",
+  "analysis_end": "2026-12-31",
+  "expected_source_rows": {
+    "customers": 1000000,
+    "orders": 1075683,
+    "products": 50000,
+    "order_items": 4280732,
+    "sessions": 7455296,
+    "returns": 400293,
+    "support_tickets": 66938
+  },
+  "expected_scoped_orders": 956777,
+  "expected_delivered_orders": 901762,
+  "money_scale": 2,
+  "order_line_tolerance": "0.01"
+}
