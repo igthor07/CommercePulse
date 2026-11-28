@@ -1,4 +1,5 @@
 """Steps 126, 127, 131-133: reconcile lineage, quality, Gold totals and generate actual report."""
+import os
 from pathlib import Path
 from delta.tables import DeltaTable
 from pyspark import StorageLevel
@@ -108,7 +109,11 @@ def main():
                    '- Gold checks cover totals, key uniqueness and festive reconciliation, not every derived metric.',
                    '- No live Kafka ingestion, distributed cluster, Hive or Airflow execution in this phase.',
                    '- Git commit and push must be performed and verified separately.', '']
-        path = ROOT / 'documentation/medallion/Phase_4_Medallion_Report.md'
+        path = Path(os.environ.get(
+            'CP_PHASE4_REPORT',
+            str(ROOT / 'documentation/medallion/Phase_4_Medallion_Report.md')
+        ))
+        path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text('\n'.join(report), encoding='utf-8')
         print('Report:', path, flush=True)
         print('PHASE 4 VALIDATION PASSED', flush=True)

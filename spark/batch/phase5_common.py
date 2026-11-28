@@ -13,7 +13,10 @@ ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / 'datasets/raw/FreeEcommerceTwin14M'
 SILVER = ROOT / 'datasets/silver/ecommerce'
 GOLD = ROOT / 'datasets/gold/ecommerce'
-REPORT = ROOT / 'documentation/batch/Phase_5_Batch_ETL_Report.md'
+REPORT = Path(os.environ.get(
+    'CP_PHASE5_REPORT',
+    str(ROOT / 'documentation/batch/Phase_5_Batch_ETL_Report.md')
+))
 CFG = json.loads((ROOT / 'config/ecommerce_etl.json').read_text())
 EXPECTED = CFG['expected_source_rows']
 KEYS = dict(customers='customer_id', orders='order_id', products='product_id',

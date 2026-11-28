@@ -5,6 +5,7 @@ import re
 import subprocess
 import sys
 from decimal import Decimal
+import os
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -125,7 +126,10 @@ def main():
         '- https://hive.apache.org/docs/latest/admin/setting-up-hive-with-docker/',
         '- https://hive.apache.org/docs/latest/language/languagemanual-ddl/',
         '- https://hive.apache.org/development/gettingstarted-latest/','']
-    path=ROOT/'documentation/hive/Phase_6_Hive_Report.md'
+    path = Path(os.environ.get(
+        'CP_PHASE6_REPORT',
+        str(ROOT / 'documentation/hive/Phase_6_Hive_Report.md')
+    ))
     path.parent.mkdir(parents=True,exist_ok=True)
     path.write_text('\n'.join(report))
     pointer=EXPORT/'latest_validated.json'
